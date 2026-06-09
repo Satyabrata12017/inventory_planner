@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2026-01-04 23:21:39.912669",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-01-04 23:46:03.728964",
+ "modified_by": "Administrator",
+ "module": "Inventory Planner",
+ "name": "inventory-planner",
+ "owner": "Administrator",
+ "page_name": "inventory-planner",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Inventory Planner"
+}
